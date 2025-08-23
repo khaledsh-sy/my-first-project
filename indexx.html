@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quizz Time</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="quiz-body">
+  <h1 id="welcome"><b>Welcome to Quizz Time</b></h1>
+  <p id="description">Test your knowledge with our fun quizzes!</p>
+
+  <div class="quiz-container">
+    <h2 class="main">Lets test your history knowledge</h2>
+    <p class="que">Who was the first president of the United States?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">George Washington</button></li>
+      <li><button class="quiz-button">Thomas Jefferson</button></li>
+      <li><button class="quiz-button">Abraham Lincoln</button></li>
+    </ul>
+
+    <p class="que">Who was the Mongol leader who founded the Mongol Empire?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">Genghis Khan</button></li>
+      <li><button class="quiz-button">Kublai Khan</button></li>
+      <li><button class="quiz-button">Tamerlane</button></li>
+    </ul>
+
+    <p class="que">Main causes of World War I?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">Militarism</button></li>
+      <li><button class="quiz-button" data-correct="true">Alliances</button></li>
+      <li><button class="quiz-button" data-correct="true">Imperialism</button></li>
+      <li><button class="quiz-button" data-correct="true">Nationalism</button></li>
+    </ul>
+  </div>
+
+  <div class="quiz-container">
+    <h2 class="main">Lets test your Geography knowledge</h2>
+    <p class="que">What is the capital city of Thailand?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">Bangkok</button></li>
+      <li><button class="quiz-button">Chiang Mai</button></li>
+      <li><button class="quiz-button">Phuket</button></li>
+    </ul>
+
+    <p class="que">Which country is in the picture?</p>
+    <img src="locator-map-showing-the-location-of-the-country-denmark-in-europe-the-country-is-highlighted-with-a-red-polygon-small-countries-are-also-marked-with-2XCK5YB.jpg" alt="map image" width="300" height="200">
+    <ul>
+      <li><button class="quiz-button" data-correct="true">Denmark</button></li>
+      <li><button class="quiz-button">Sweden</button></li>
+      <li><button class="quiz-button">Belgium</button></li>
+    </ul>
+
+    <p class="que">Which is the largest desert in the world?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">Sahara Desert</button></li>
+      <li><button class="quiz-button">Arabian Desert</button></li>
+      <li><button class="quiz-button">Gobi Desert</button></li>
+    </ul>
+  </div>
+
+  <div class="quiz-container">
+    <h2 class="main">Lets test your Science knowledge</h2>
+    <p class="que">What is the chemical symbol for water?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">H2O</button></li>
+      <li><button class="quiz-button">O2</button></li>
+      <li><button class="quiz-button">CO2</button></li>
+    </ul>
+
+    <p class="que">How many bones are in the human body?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">206</button></li>
+      <li><button class="quiz-button">205</button></li>
+      <li><button class="quiz-button">201</button></li>
+    </ul>
+
+    <p class="que">How many chambers in the human heart?</p>
+    <ul>
+      <li><button class="quiz-button">2</button></li>
+      <li><button class="quiz-button">3</button></li>
+      <li><button class="quiz-button" data-correct="true">4</button></li>
+    </ul>
+
+    <p class="que">What is the largest organ in the human body?</p>
+    <ul>
+      <li><button class="quiz-button" data-correct="true">Skin</button></li>
+      <li><button class="quiz-button">Liver</button></li>
+      <li><button class="quiz-button">Heart</button></li>
+    </ul>
+  </div>
+
+  <div id="overall-result">
+    <p id="final-score"><b>Your final score is:</b> <span id="score-value">0</span></p>
+    <p id="message"></p>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

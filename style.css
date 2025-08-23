@@ -1,0 +1,48 @@
+#quiz-body {
+  display: flex;
+  flex-direction: column;
+  background-image: url('pexels-northbright-massaba-504235894-33558172.jpg');
+  align-items: center;
+  background-size: cover;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.quiz-button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #06d0df;
+  color: black;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.quiz-button.correct {
+  background-color: green;
+  color: white;
+}
+
+.quiz-button.wrong {
+  background-color: red;
+  color: white;
+}
+
+.que, #welcome, #description, .main {
+  font-weight: bold;
+  margin: 20px 0;
+  color: rgb(3, 107, 29);
+}
+
+.main {
+  background-color: rgb(230, 201, 180);
+  color: black;
+}
+
+#overall-result {
+  margin: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+}
