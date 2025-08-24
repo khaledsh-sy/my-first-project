@@ -7,7 +7,7 @@ buttons.forEach(button => {
   button.addEventListener("click", () => {
     const parent = button.parentElement.parentElement; // <ul>
 
-    // إذا السؤال تمت إجابته من قبل → ما يقدر يجاوب مرة ثانية
+    
     if (parent.classList.contains("answered")) return;
 
     answeredQuestions++;
@@ -18,19 +18,19 @@ buttons.forEach(button => {
       score++;
     } else {
       button.classList.add("wrong");
-      // خلي الإجابة الصحيحة تظهر خضراء
+     
       const correctBtn = parent.querySelector("[data-correct='true']");
       if (correctBtn) correctBtn.classList.add("correct");
     }
 
-    // تعطيل جميع أزرار هذا السؤال حتى ما يقدر يضغط ثاني مرة
+   
     const allBtns = parent.querySelectorAll("button");
     allBtns.forEach(btn => btn.disabled = true);
 
-    // تحديث النتيجة
+   
     document.getElementById("score-value").textContent = score;
 
-    // إذا خلصت كل الأسئلة، أعرض النتيجة
+   
     if (answeredQuestions === document.querySelectorAll("ul").length) {
       let message = "";
       if (score < 5) {
